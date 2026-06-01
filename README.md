@@ -1,5 +1,7 @@
 # Unitree A1 Trot Gait in MuJoCo
 
+![](Untitled%20design%281%29.gif)
+
 Classical model-based quadruped locomotion for the Unitree A1, built in MuJoCo.
 The project combines gait state machines, quintic Cartesian swing/stance
 trajectories, analytic inverse kinematics, Jacobian-based mapping, and torque
